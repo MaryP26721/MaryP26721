@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi everyone, I'm MaryP26721
 
-<!--
-**MaryP26721/MaryP26721** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught programmer · learning Polish
 
-Here are some ideas to get you started:
+> Self-taught developer | JavaScript & Node.js. Writing more Julia. Into bug bounties and martial arts. Conversational Swedish.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- CLI design
+- side projects
+- ⚡ I prefer tabs, but I will not fight you about it.
+- PHP, Python & Flask, C++ & Python, JavaScript, SQL, Python & Django
+- 🌱 Learning Estonian and French
+- 🔭 Currently building an open-source library
+- 🧪 Exploring databases
+- 🔨 Building a local-first app
+
+_Have a good one!_
